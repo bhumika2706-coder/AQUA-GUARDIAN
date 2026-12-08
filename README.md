@@ -2,7 +2,8 @@
 
 This robot is designed to be environmentally friendly, collecting waste from water and monitoring water quality while cultivating plants that can be used for natural fish feed, thereby improving the cleanliness and sustainability of the aquatic environment.
 
-<img width="688" height="920" alt="WhatsApp Image 2026-12-08 at 08 36 17" src="https://github.com/user-attachments/assets/1e165795-626d-464d-b19d-e1306f241782" />
+<img width="375" height="370" alt="image" src="https://github.com/user-attachments/assets/cde6a74d-91d0-456a-8315-38caa5d6c3f0" />
+
 
 ## 🌟 Key Features
 
